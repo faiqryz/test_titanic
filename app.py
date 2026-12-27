@@ -2,7 +2,7 @@ import streamlit as st
 import pandas as pd
 import joblib
 
-@st.chache_resource
+@st.cache_resource
 def load_model(path):
     return joblib.load(path)
 
